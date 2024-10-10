@@ -23,15 +23,15 @@ pip install -r requirements.txt
 ```
 
 ### Explorative Datenanalyse (EDA) durchführen:
-Führen Sie das EDA-Skript `eda.py` aus, um die Daten zu analysieren und zu visualisieren. Zum Beispiel:
+Führen Sie das EDA-Skript `eda.py` aus, um die Daten zu analysieren und zu visualisieren.
 ```bash
-python eda.py
+python src/eda.py
 ```
 
 ### Kundensegmentierungsmodell trainieren:
-Verwenden Sie die Datei `Segmentierungsmodell.py`, um das Segmentierungsmodell zu erstellen. Beispiel:
+Verwenden Sie das Skript `Segmentierungsmodell.py`, um das Segmentierungsmodell zu erstellen.
 ```bash
-python Segmentierungsmodell.py
+python src/Segmentierungsmodell.py
 ```
 
 ### Modell testen und evaluieren:
