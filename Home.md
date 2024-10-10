@@ -35,7 +35,8 @@ python src/Segmentierungsmodell.py
 ```
 
 ### Modell testen und evaluieren:
-Führen Sie Tests und Evaluierungen des trainierten Modells durch, um die Leistung zu überprüfen. Wenn dies in `Segmentierungsmodell.py` enthalten ist, können Sie das Skript einfach erneut ausführen oder spezifische Funktionen dafür aufrufen.
+Führen Sie Tests und Evaluierungen des trainierten Modells durch, um die Leistung zu überprüfen. Das Skript `Segmentierungsmodell.py` enthält alle erforderlichen Schritte zur Durchführung dieser Evaluierung. Sie können das Skript einfach erneut ausführen oder spezifische Funktionen dafür aufrufen.
+
 
 ### Ergebnisse interpretieren:
 Überprüfen Sie die generierten Ergebnisse und visualisieren Sie die Kundensegmentierungen, um Erkenntnisse für Marketingstrategien abzuleiten.
